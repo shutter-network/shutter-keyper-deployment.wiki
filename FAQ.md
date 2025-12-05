@@ -1,3 +1,7 @@
+## Table of Contents
+[Deployment](#deployment)
+- [How to apply changes from a docker-compose override](#how-to-apply-changes-from-a-docker-compose-override)
+
 ## Deployment
 
 ### How to apply changes from a docker-compose override
