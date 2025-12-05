@@ -6,13 +6,7 @@
 
 ### How to apply changes from a docker-compose override
 
-In our deployment, we use additional Compose file, such as:
-
-```
--f docker-compose.loki.yml
-```
-
-so any override will not be included, unless by using the below command:
+In order to include an override when running a docker compose command, the override needs to be added with the `-f` flag in order to be included, as shown below. This is due to the fact that we are adding additional compose files manually.
 
 ```
 docker compose -f docker-compose.yml
